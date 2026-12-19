@@ -1,0 +1,2 @@
+Nyx WA 0.1.18 — Android API 24 (7.0) ou superior. APKs por ABI. A gravação de notas de voz exige API 29 (Android 10). Android 6: o Node empacotado não é compatível.
+O build de manutenção usa o APK 0.1.17 como base para engine.zip e binários ARM64. Para as outras ABIs, os pacotes nodejs-lts, libc++, c-ares, libicu, libsqlite, openssl e zlib do repositório Termux são extraídos sob a estrutura indicada no script. Usar esbuild, patchelf, SDK 34, D8, zipalign e apksigner. A chave de assinatura não é distribuída. Nenhuma instalação do Termux é necessária no telefone.

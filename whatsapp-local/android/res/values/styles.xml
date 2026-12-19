@@ -1,0 +1,7 @@
+<resources>
+    <style name="NyxTheme" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#15101F</item>
+        <item name="android:statusBarColor">#15101F</item>
+        <item name="android:navigationBarColor">#15101F</item>
+    </style>
+</resources>
